@@ -24,7 +24,7 @@
 //!
 //! The familiar, its boost and hasFamiliar are the player's familiar
 //! manager's (super::super::familiars). Not ported, and answered by name
-//! (docs/live-world.md): SkillcapePerks (inactive), the bird nest drop,
+//! (docs/live-world.md): SkillcapePerks (inactive), the bird nest drop
 //! and the inferno adze's projectile (skipped; `PlayerDispatch`, the
 //! ResourceProducedEvent, is dispatched through super::super::events),
 //! and the farming patch of a farmed tree (none found, so such a tree's
